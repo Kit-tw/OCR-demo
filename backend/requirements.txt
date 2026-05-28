@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+easyocr
+pdf2image
+Pillow
+numpy
+python-multipart
+opencv-python
